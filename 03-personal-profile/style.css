@@ -1,0 +1,16 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;display:grid;place-items:center;padding:24px;font-family:"Segoe UI",system-ui,sans-serif;background:linear-gradient(135deg,#fbc2eb,#a6c1ee);color:#2b2d42}
+.back{position:fixed;top:16px;left:16px;color:#2b2d42;text-decoration:none;font-size:.9rem;background:#ffffffaa;padding:6px 12px;border-radius:99px}
+.card{width:min(100%,380px);background:#fff;border-radius:28px;padding:40px 28px 32px;text-align:center;box-shadow:0 20px 50px rgba(43,45,66,.18);transition:transform .3s}
+.card:hover{transform:translateY(-6px)}
+.avatar{width:104px;height:104px;margin:0 auto 18px;border-radius:50%;display:grid;place-items:center;font-size:2rem;font-weight:700;color:#fff;background:linear-gradient(135deg,#f093fb,#f5576c);box-shadow:0 0 0 6px #fde4f2}
+h1{font-size:1.7rem}
+.role{color:#f5576c;font-weight:600;margin:4px 0 16px}
+.bio{line-height:1.6;color:#555;font-size:.95rem}
+.stats{list-style:none;display:flex;justify-content:space-around;margin:24px 0;padding:16px 0;border-block:1px solid #eee}
+.stats strong{display:block;font-size:1.3rem}
+.stats span{font-size:.8rem;color:#888}
+.links{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.links a{padding:9px 18px;border-radius:99px;background:#2b2d42;color:#fff;text-decoration:none;font-size:.85rem;transition:background .2s}
+.links a:hover{background:#f5576c}
+@media (max-width:420px){.card{padding:32px 20px}}
