@@ -1,0 +1,16 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#eef6f6;color:#183036;font-family:"Segoe UI",system-ui,sans-serif;line-height:1.6}
+.head{background:linear-gradient(120deg,#0b7a75,#14a098);color:#fff;padding:36px 8vw 48px}
+.back{color:#c6f1ec;font-size:.85rem;text-decoration:none;display:inline-block;margin-bottom:20px}
+.head h1{font-size:clamp(2rem,5vw,3rem)}
+.wrap{display:grid;grid-template-columns:2fr 1fr;gap:36px;padding:40px 8vw;margin-top:-24px}
+section{background:#fff;border-radius:14px;padding:26px;margin-bottom:24px;box-shadow:0 8px 24px #0b7a7514}
+h2{color:#0b7a75;font-size:1.1rem;text-transform:uppercase;letter-spacing:.12em;margin-bottom:16px}
+.timeline{list-style:none;border-left:3px solid #bfe3df;padding-left:22px}
+.timeline li{position:relative;margin-bottom:22px}
+.timeline li::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:#14a098;border:3px solid #fff;box-shadow:0 0 0 2px #14a098}
+time{font-size:.8rem;color:#e07a1f;font-weight:700}
+.chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{background:#e0f4f2;color:#0b7a75;padding:5px 13px;border-radius:99px;font-size:.85rem;transition:background .2s,color .2s}
+.chips li:hover{background:#0b7a75;color:#fff}
+@media (max-width:760px){.wrap{grid-template-columns:1fr}}
